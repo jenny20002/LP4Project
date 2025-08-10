@@ -1,0 +1,12 @@
+# Ignorar carpeta node_modules
+node_modules/
+
+# Ignorar archivos de entorno
+*.env
+
+# Ignorar logs
+*.log
+
+# Ignorar carpetas de build/dist si las usas
+dist/
+build/
