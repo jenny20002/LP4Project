@@ -10,3 +10,6 @@ node_modules/
 # Ignorar carpetas de build/dist si las usas
 dist/
 build/
+
+# Ignorar archivo con credenciales de Firebase (Google Cloud)
+config/firebase-adminsdk.json
